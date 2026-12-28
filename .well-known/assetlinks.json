@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "app.netlify.rainbow_lollipop_851ed6.twa",
-        "sha256_cert_fingerprints": ["2A:83:7F:34:89:82:97:F6:F7:0C:E5:77:CA:F1:70:36:76:7F:7B:37:DE:CE:31:C4:80:48:4C:90:99:5F:C7:DD"]
-      }
-    }]
