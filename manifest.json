@@ -1,0 +1,31 @@
+{
+  "background_color": "#282e5b",
+  "dir": "ltr",
+  "display": "fullscreen",
+  "name": "Pikachu: Wild Spark",
+  "orientation": "landscape",
+  "scope": "/",
+  "short_name": "Wild Spark",
+  "start_url": "/",
+  "theme_color": "#282e5b",
+  "icons": [
+    {
+      "src": "https://rainbow-lollipop-851ed6.netlify.app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://rainbow-lollipop-851ed6.netlify.app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://rainbow-lollipop-851ed6.netlify.app/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
